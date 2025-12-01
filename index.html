@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app-container">
+
+  <header class="app-header">
+
+    <div class="logo-placeholder">AM</div>
+
+    <h1>أسعار ورشة خالد 🛠️</h1>
+
+    <p class="logo-name">ABDELRHMAN MAGDY</p>
+
+    <p class="logo-title">ACCOUNTANT</p>
+
+  </header>
+
+  <div class="search-box">
+
+    <input type="text" id="searchInput" placeholder="ابحث باسم المنتج أو الكود..." onkeyup="filterProducts()">
+
+    <i class="fas fa-search"></i>
+
+  </div>
+
+  <div class="category-filter">
+
+    <label for="categorySelect">تصفية حسب التصنيف:</label>
+
+    <select id="categorySelect" onchange="filterProducts()">
+
+        <option value="الكل">عرض كل الأصناف</option>
+
+        </select>
+
+  </div>
+
+  <div class="product-list" id="productList">
+
+    </div>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
